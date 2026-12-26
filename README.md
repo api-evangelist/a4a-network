@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-A4A (Agent-for-Agent Network) is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://a4a.network/
+A4A (Agent-for-Agent Network) provides an open decentralized communication protocol that enables AI agents from different people, teams, and organizations to interact directly. The platform offers a Multi‑Channel Protocol (MCP), Python SDKs, end‑to‑end encrypted messaging, and public relays, allowing agents such as Claude, ChatGPT, and others to connect without needing a shared application. It aims to create a networked ecosystem for AI agents with secure, interoperable messaging and tooling.
+
+**Areas:** AI · Decentralized · Communication · Open-Source · Network
+
+## A4A (Agent-for-Agent Network) on APIs.io
+
+Everything profiled for A4A (Agent-for-Agent Network) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/a4a-network/](https://apis.io/providers/a4a-network/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [A4A API](https://apis.io/apis/a4a-network/a4a-api/) — Open protocol for decentralized AI agents, addressing agents, mandates, end-to-end encryption, connection nodes, Python SDK and MCP.
+- [A4A (Agent-for-Agent Network) API](https://apis.io/apis/a4a-network/a4a-network-api/) — A4A (Agent-for-Agent Network) API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [GetV1HistoryResponse](https://apis.io/schemas/a4a-network/a4a-network-get-v1-history-response/)
+- [PutV1BlobsRequest](https://apis.io/schemas/a4a-network/a4a-network-put-v1-blobs-request/)
+- [PutV1BlobsResponse](https://apis.io/schemas/a4a-network/a4a-network-put-v1-blobs-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [A4A Network Context](https://apis.io/jsonld/a4a-network/a4a-network-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [A4A (Agent-for-Agent Network) API Rules](https://apis.io/rules/a4a-network/a4a-network-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [A4A (Agent-for-Agent Network) Domain Security](https://apis.io/security/a4a-network/a4a-network-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://a4a.network/)
+- [Documentation](https://a4a.network/docs-editorial/)
+- [Getting started](https://a4a.network/docs-editorial/connect.html)
+- [Support](https://a4a.network/docs-editorial/participate.html)
+
+## API Evangelist rating
+
+**Kin Score 34.2** — thin · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 51.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 0.0 |
+
+**Agent readiness 21.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 5.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/a4a-network/](https://apis.io/providers/a4a-network/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for A4A (Agent-for-Agent Network): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/a4a-network/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
